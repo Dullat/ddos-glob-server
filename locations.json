@@ -1,0 +1,211 @@
+{
+  "sources": [
+    { "lat": 39.9042, "lng": 116.4074, "name": "Beijing", "country": "China" },
+    { "lat": 55.7558, "lng": 37.6173, "name": "Moscow", "country": "Russia" },
+    { "lat": 31.2304, "lng": 121.4737, "name": "Shanghai", "country": "China" },
+    { "lat": 26.8206, "lng": 30.8025, "name": "Luxor", "country": "Egypt" },
+    {
+      "lat": 23.8103,
+      "lng": 90.4125,
+      "name": "Dhaka",
+      "country": "Bangladesh"
+    },
+    { "lat": 28.7041, "lng": 77.1025, "name": "Delhi", "country": "India" },
+    {
+      "lat": 14.5995,
+      "lng": 120.9842,
+      "name": "Manila",
+      "country": "Philippines"
+    },
+    {
+      "lat": -14.235,
+      "lng": -51.9253,
+      "name": "Brasília",
+      "country": "Brazil"
+    },
+    {
+      "lat": 35.9078,
+      "lng": 127.7669,
+      "name": "Seoul",
+      "country": "South Korea"
+    },
+    { "lat": 41.0082, "lng": 28.9784, "name": "Istanbul", "country": "Turkey" },
+    { "lat": 50.4501, "lng": 30.5234, "name": "Kyiv", "country": "Ukraine" },
+    { "lat": 52.2297, "lng": 21.0122, "name": "Warsaw", "country": "Poland" },
+    { "lat": 25.2048, "lng": 55.2708, "name": "Dubai", "country": "UAE" },
+    {
+      "lat": -26.2041,
+      "lng": 28.0473,
+      "name": "Johannesburg",
+      "country": "South Africa"
+    },
+    {
+      "lat": 19.4326,
+      "lng": -99.1332,
+      "name": "Mexico City",
+      "country": "Mexico"
+    },
+    {
+      "lat": -34.6118,
+      "lng": -58.396,
+      "name": "Buenos Aires",
+      "country": "Argentina"
+    },
+    {
+      "lat": 33.6844,
+      "lng": 73.0479,
+      "name": "Islamabad",
+      "country": "Pakistan"
+    },
+    { "lat": 35.6892, "lng": 51.389, "name": "Tehran", "country": "Iran" },
+    { "lat": 33.8938, "lng": 35.5018, "name": "Beirut", "country": "Lebanon" },
+    {
+      "lat": 24.7136,
+      "lng": 46.6753,
+      "name": "Riyadh",
+      "country": "Saudi Arabia"
+    }
+  ],
+  "targets": [
+    {
+      "lat": 37.7749,
+      "lng": -122.4194,
+      "name": "San Francisco",
+      "country": "USA",
+      "sector": "Tech"
+    },
+    {
+      "lat": 40.7128,
+      "lng": -74.006,
+      "name": "New York",
+      "country": "USA",
+      "sector": "Finance"
+    },
+    {
+      "lat": 51.5074,
+      "lng": -0.1278,
+      "name": "London",
+      "country": "UK",
+      "sector": "Banking"
+    },
+    {
+      "lat": 35.6762,
+      "lng": 139.6503,
+      "name": "Tokyo",
+      "country": "Japan",
+      "sector": "Technology"
+    },
+    {
+      "lat": 48.8566,
+      "lng": 2.3522,
+      "name": "Paris",
+      "country": "France",
+      "sector": "Government"
+    },
+    {
+      "lat": 52.52,
+      "lng": 13.405,
+      "name": "Berlin",
+      "country": "Germany",
+      "sector": "Infrastructure"
+    },
+    {
+      "lat": 41.9028,
+      "lng": 12.4964,
+      "name": "Rome",
+      "country": "Italy",
+      "sector": "Government"
+    },
+    {
+      "lat": 59.3293,
+      "lng": 18.0686,
+      "name": "Stockholm",
+      "country": "Sweden",
+      "sector": "Banking"
+    },
+    {
+      "lat": 47.3769,
+      "lng": 8.5417,
+      "name": "Zurich",
+      "country": "Switzerland",
+      "sector": "Finance"
+    },
+    {
+      "lat": -33.8688,
+      "lng": 151.2093,
+      "name": "Sydney",
+      "country": "Australia",
+      "sector": "Infrastructure"
+    },
+    {
+      "lat": 43.6532,
+      "lng": -79.3832,
+      "name": "Toronto",
+      "country": "Canada",
+      "sector": "Banking"
+    },
+    {
+      "lat": 55.6761,
+      "lng": 12.5683,
+      "name": "Copenhagen",
+      "country": "Denmark",
+      "sector": "Government"
+    },
+    {
+      "lat": 60.1699,
+      "lng": 24.9384,
+      "name": "Helsinki",
+      "country": "Finland",
+      "sector": "Technology"
+    },
+    {
+      "lat": 52.3676,
+      "lng": 4.9041,
+      "name": "Amsterdam",
+      "country": "Netherlands",
+      "sector": "Finance"
+    },
+    {
+      "lat": 50.8503,
+      "lng": 4.3517,
+      "name": "Brussels",
+      "country": "Belgium",
+      "sector": "Government"
+    },
+    {
+      "lat": 38.7223,
+      "lng": -9.1393,
+      "name": "Lisbon",
+      "country": "Portugal",
+      "sector": "Infrastructure"
+    },
+    {
+      "lat": 45.4642,
+      "lng": 9.19,
+      "name": "Milan",
+      "country": "Italy",
+      "sector": "Finance"
+    },
+    {
+      "lat": 50.0755,
+      "lng": 14.4378,
+      "name": "Prague",
+      "country": "Czech Republic",
+      "sector": "Technology"
+    },
+    {
+      "lat": 47.4979,
+      "lng": 19.0402,
+      "name": "Budapest",
+      "country": "Hungary",
+      "sector": "Banking"
+    },
+    {
+      "lat": 59.9139,
+      "lng": 10.7522,
+      "name": "Oslo",
+      "country": "Norway",
+      "sector": "Energy"
+    }
+  ]
+}
